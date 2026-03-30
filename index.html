@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azizul Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+  margin: 0;
+}
+
+.container {
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 15px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 10px;
+}
+
+.item {
+  background: rgba(0,0,0,0.4);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+button {
+  margin-top: 8px;
+  background: linear-gradient(135deg,#00c6ff,#0072ff);
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Azizul Store ⚡</h1>
+<p style="text-align:center;">Top Up Cepat & Murah</p>
+
+<!-- PUBG -->
+<div class="card">
+<h2>PUBG Mobile</h2>
+<div class="grid">
+<div class="item">60 UC - 4.500 <br><button onclick="wa('PUBG 60 UC - 4500')">Beli</button></div>
+<div class="item">120 UC - 9.000 <br><button onclick="wa('PUBG 120 UC - 9000')">Beli</button></div>
+<div class="item">325 UC - 22.000 <br><button onclick="wa('PUBG 325 UC - 22000')">Beli</button></div>
+<div class="item">385 UC - 26.500 <br><button onclick="wa('PUBG 385 UC - 26500')">Beli</button></div>
+<div class="item">660 UC - 44.000 <br><button onclick="wa('PUBG 660 UC - 44000')">Beli</button></div>
+<div class="item">720 UC - 48.500 <br><button onclick="wa('PUBG 720 UC - 48500')">Beli</button></div>
+<div class="item">1320 UC - 88.000 <br><button onclick="wa('PUBG 1320 UC - 88000')">Beli</button></div>
+<div class="item">1800 UC - 115.000 <br><button onclick="wa('PUBG 1800 UC - 115000')">Beli</button></div>
+<div class="item">3850 UC - 230.000 <br><button onclick="wa('PUBG 3850 UC - 230000')">Beli</button></div>
+<div class="item">8100 UC - 425.000 <br><button onclick="wa('PUBG 8100 UC - 425000')">Beli</button></div>
+</div>
+</div>
+
+<!-- FREE FIRE -->
+<div class="card">
+<h2>Free Fire</h2>
+<div class="grid">
+<div class="item">10 - 2.500 <br><button onclick="wa('FF 10 - 2500')">Beli</button></div>
+<div class="item">50 - 9.000 <br><button onclick="wa('FF 50 - 9000')">Beli</button></div>
+<div class="item">100 - 15.000 <br><button onclick="wa('FF 100 - 15000')">Beli</button></div>
+<div class="item">140 - 20.000 <br><button onclick="wa('FF 140 - 20000')">Beli</button></div>
+<div class="item">210 - 32.000 <br><button onclick="wa('FF 210 - 32000')">Beli</button></div>
+<div class="item">355 - 50.000 <br><button onclick="wa('FF 355 - 50000')">Beli</button></div>
+<div class="item">720 - 95.000 <br><button onclick="wa('FF 720 - 95000')">Beli</button></div>
+<div class="item">1000 - 135.000 <br><button onclick="wa('FF 1000 - 135000')">Beli</button></div>
+</div>
+</div>
+
+<!-- ML -->
+<div class="card">
+<h2>Mobile Legends</h2>
+<div class="grid">
+<div class="item">12 - 5.000 <br><button onclick="wa('ML 12 - 5000')">Beli</button></div>
+<div class="item">28 - 10.000 <br><button onclick="wa('ML 28 - 10000')">Beli</button></div>
+<div class="item">74 - 25.000 <br><button onclick="wa('ML 74 - 25000')">Beli</button></div>
+<div class="item">172 - 48.000 <br><button onclick="wa('ML 172 - 48000')">Beli</button></div>
+<div class="item">222 - 60.000 <br><button onclick="wa('ML 222 - 60000')">Beli</button></div>
+<div class="item">370 - 100.000 <br><button onclick="wa('ML 370 - 100000')">Beli</button></div>
+</div>
+</div>
+
+</div>
+
+<script>
+function wa(pesan){
+  window.location.href = "https://wa.me/6285189262054?text=Halo saya mau top up " + pesan;
+}
+</script>
+
+</body>
+</html>
